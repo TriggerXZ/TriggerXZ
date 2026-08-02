@@ -24,6 +24,8 @@ All projects are **MIT-licensed**, **production-tested**, and **free to use**.
 
 ## 💼 Currently open to
 
+- **Client projects:** Custom AI agents for dev teams — [service + pricing](https://triggerxz.github.io/ai-agents-service/) (from $300)
+- **Instant templates:** Tested, documented agents you can buy and run — [template marketplace](https://triggerxz.github.io/ai-agents-service/templates/) (from $9)
 - **Remote opportunities** (LatAm timezone, UTC-5)
 - **AI engineering / agent development** roles
 - **Freelance contracts** (Claude Code custom skills, automation scripts, bug fixes)
