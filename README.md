@@ -1,65 +1,56 @@
-# Hi, I'm Dante 👋
+<p align="center">
+  <img src="https://raw.githubusercontent.com/TriggerXZ/portfolio/main/assets/avatar.jpg" width="120" style="border-radius: 50%; border: 3px solid #f0b90b;" alt="Airton Márquez" />
+</p>
 
-**AI-Powered Developer** building open-source tools for [Claude Code](https://claude.com/product/claude-code) (Anthropic's AI coding assistant).
+<h1 align="center" style="color: #f5f5f5; margin-bottom: 4px;">Airton Márquez</h1>
+<p align="center" style="color: #f0b90b; letter-spacing: 3px; font-weight: 600; margin: 0;">AI DEVELOPER · FULL-STACK BUILDER</p>
+<p align="center" style="color: #9ca3af; margin-top: 6px;">Barranquilla, Colombia · UTC-5</p>
 
-I work WITH AI daily — using it as my pair-programming partner to ship production-quality code 3x faster than traditional freelancers.
-
-## 🛠️ What I build
-
-| Tool | What it does | Stack |
-|---|---|---|
-| **[generate-changelog](https://github.com/TriggerXZ/generate-changelog)** | Auto-generates `CHANGELOG.md` from git history. 7/7 tests pass, 7.9 KB, zero deps. | Bash |
-| **[block-destructive-commands](https://github.com/TriggerXZ/block-destructive-commands)** | Claude Code PreToolUse hook that blocks `rm -rf`, `DROP TABLE`, `git push --force`. 22/22 tests pass. | Python |
-| **[claude-review](https://github.com/TriggerXZ/claude-review)** | CLI + GitHub Action that uses Claude API to review PRs. Returns structured Markdown (Summary, Risks, Suggestions, Confidence). | Python + Claude API |
-| **CLAUDE.md template** | Opinionated Next.js 15 + SQLite SaaS template. 1,028 lines, 22 sections. Each rule has a reason. | Markdown |
-| **n8n weekly summary workflow** | Multi-agent workflow: GitHub + Linear + Slack data → Claude API → published summary. | n8n + Python |
-
-All projects are **MIT-licensed**, **production-tested**, and **free to use**.
-
-## 🏆 Recent work
-
-- **5 PRs submitted to [Anthropic's official Claude Builders Bounty](https://github.com/claude-builders-bounty)** (combined value: $575)
-- All submissions passed acceptance criteria
-- All have unit tests + sample outputs + comprehensive READMEs
-
-## 💼 Currently open to
-
-- **Client projects:** Custom AI agents for dev teams — [service + pricing](https://triggerxz.github.io/ai-agents-service/) (from $300)
-- **Instant templates:** Tested, documented agents you can buy and run — [template marketplace](https://triggerxz.github.io/ai-agents-service/templates/) (from $9)
-- **Remote opportunities** (LatAm timezone, UTC-5)
-- **AI engineering / agent development** roles
-- **Freelance contracts** (Claude Code custom skills, automation scripts, bug fixes)
-- **Part-time consulting** on AI integration
-
-## 🔧 Tech I work with daily
-
-**Languages:** Python (advanced) · JavaScript/TypeScript (intermediate) · Bash (advanced) · SQL (intermediate)
-
-**AI Stack:** Anthropic API · Claude Code · OpenAI API · prompt engineering · RAG · Function Calling · MCP
-
-**Tools:** Git · GitHub · GitHub Actions · n8n · Docker basics · Linux · VS Code
-
-## 📫 How to reach me
-
-- **GitHub:** You're already here 😊
-- **For consulting/freelance:** Open an issue on any of my repos
-- **Tip jar:** [ko-fi.com/trigger68510](https://ko-fi.com/trigger68510) (if my work helped you)
-
-## 📊 My approach
-
-1. **Understand the problem** before writing code
-2. **Ship fast** with good tests (7/7 minimum, no skipped tests)
-3. **Document everything** (READMEs, examples, sample outputs)
-4. **Open source by default** (MIT license, public repos)
-5. **Use AI as leverage** (I'm 3x more productive than traditional devs because I use the same tools I build)
-
-## 💡 Currently exploring
-
-- Building more **Claude Code skills** (the ecosystem is exploding)
-- **AI agent frameworks** (LangChain, AutoGPT, custom agents)
-- **Production RAG systems** for business use cases
-- **Code review automation** at scale
+<p align="center">
+  <a href="https://triggerxz.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-triggerxz.github.io%2Fportfolio-f0b90b?style=flat&labelColor=0d0d0d" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/airton-m%C3%A1rquez-abril-5a9969426"><img src="https://img.shields.io/badge/LinkedIn-airton--m%C3%A1rquez--abril-f0b90b?style=flat&labelColor=0d0d0d" alt="LinkedIn" /></a>
+  <a href="mailto:kaminatrigger@gmail.com"><img src="https://img.shields.io/badge/Email-kaminatrigger%40gmail.com-f0b90b?style=flat&labelColor=0d0d0d" alt="Email" /></a>
+</p>
 
 ---
 
-*"I don't just use AI tools. I BUILD them."*
+## About
+
+Web developer focused on **generative AI and intelligent automation**. Co-founder and lead developer of **[ScooterCoop](https://github.com/TriggerXZ/ScooterCoop)** — an electric scooter rental platform at the Malecón de Barranquilla that I built end-to-end: architecture, development, and operations.
+
+I ship full-stack products with **Astro, JavaScript/TypeScript, Python, and SQL**, integrating APIs and AI models (Claude, LLMs) into production. Currently training in **N8N, Docker, and cloud (Azure/GCP)**.
+
+## Featured repositories
+
+| Repository | What it does | Stack |
+|---|---|---|
+| [**portfolio**](https://github.com/TriggerXZ/portfolio) | Personal portfolio — dark gold design system · [live site](https://triggerxz.github.io/portfolio/) | HTML/CSS/JS |
+| [**ScooterCoop**](https://github.com/TriggerXZ/ScooterCoop) | Electric scooter rental platform — corporate website, rental management, online booking | Astro |
+| [**block-destructive-commands**](https://github.com/TriggerXZ/block-destructive-commands) | Claude Code hook that blocks `rm -rf`, `DROP TABLE`, `git push --force` — 22/22 tests | Shell |
+| [**generate-changelog**](https://github.com/TriggerXZ/generate-changelog) | Keep-a-Changelog `CHANGELOG.md` generated from git history — zero dependencies | Bash |
+| [**claude-code-bounty-submissions**](https://github.com/TriggerXZ/claude-code-bounty-submissions) | 5 production-ready Claude Code skills — tested, documented, ready to merge | Python |
+| [**Btracker**](https://github.com/TriggerXZ/Btracker) | Real-time bus tracking — traffic-aware ETA, geofencing proximity alerts | Flutter/Dart |
+
+## Tech stack
+
+**Languages** — Python · JavaScript/TypeScript · SQL · Bash · HTML/CSS
+
+**AI & Data** — Claude (Code, Skills, Hooks) · LLMs · RAG · Prompt Engineering
+
+**Web & Full-Stack** — Astro · React · REST APIs · JSON · Responsive Design
+
+**Automation & Tools** — Git/GitHub · GitHub Actions · N8N · Docker · Azure/GCP
+
+## Currently
+
+- Building AI-powered automation and agentic tools with Claude Code
+- Learning N8N, Docker, and cloud infrastructure (Azure/GCP)
+- Open to **junior AI developer / full-stack roles** — remote or Barranquilla
+- Co-founder at ScooterCoop — electric scooter rental at the Malecón
+
+---
+
+<p align="center" style="color: #6b7280;">
+  <a href="https://triggerxz.github.io/portfolio/">triggerxz.github.io/portfolio</a> ·
+  <a href="https://www.linkedin.com/in/airton-m%C3%A1rquez-abril-5a9969426">linkedin.com/in/airton-márquez-abril</a>
+</p>
